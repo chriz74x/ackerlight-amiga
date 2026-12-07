@@ -1,6 +1,6 @@
 # Speedball Trainer — Ackerlight (1988)
 
-[**Run the demo in your browser**](https://chriz74x.github.io/ackerlight-amiga/index.html)
+[**Run the intro in your browser**](https://chriz74x.github.io/ackerlight-amiga/index.html)
 
 A native JavaScript/Canvas recreation of the original Amiga intro, featuring its original graphics and Soundtracker music. No emulator or video playback. Includes the Lola Retro 1084S CRT shader (Flat by default).
 
